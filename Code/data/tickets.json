@@ -1,0 +1,98 @@
+[
+  {
+    "ticket_id": "T-001",
+    "customer": "Northstar Logistics",
+    "email": "ops@northstar.example",
+    "subject": "Invoice missing from last month's renewal",
+    "body": "Hi team, I cannot find the invoice for our April renewal. Please send it over. Account id A-1001.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-002",
+    "customer": "BluePeak Retail",
+    "email": "finance@bluepeak.example",
+    "subject": "We were charged twice for the pro subscription",
+    "body": "Our card was charged twice for order O-9002. Please investigate and advise on a refund.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-003",
+    "customer": "Vertex Health",
+    "email": "it@vertex.example",
+    "subject": "SSO login failure for multiple users",
+    "body": "Users are getting login errors after SSO redirect. This is blocking access for account A-1003.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-004",
+    "customer": "Cobalt Media",
+    "email": "ceo@cobalt.example",
+    "subject": "Need a new export API",
+    "body": "Please add an API to export all campaign data. It would save our team hours every week.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-005",
+    "customer": "Northstar Logistics",
+    "email": "admin@northstar.example",
+    "subject": "Can you reset a locked user account?",
+    "body": "One user is locked out after too many failed logins. We need instructions or a reset.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-006",
+    "customer": "Summit SaaS",
+    "email": "help@summit.example",
+    "subject": "Service is down and we need it fixed now",
+    "body": "Everything is broken and your product is useless. Our dashboards are empty. Account A-1005.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-007",
+    "customer": "Unknown",
+    "email": "mystery@example.com",
+    "subject": "Problem",
+    "body": "It isn't working. Please fix this ASAP.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-008",
+    "customer": "BluePeak Retail",
+    "email": "cto@bluepeak.example",
+    "subject": "Need to cancel our renewal",
+    "body": "We want to cancel the renewal on O-9002 and understand any refund eligibility.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-009",
+    "customer": "Vertex Health",
+    "email": "billing@vertex.example",
+    "subject": "Invoice amount does not match contract",
+    "body": "Our renewal amount looks too high compared with the contract. Please review order O-9003.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-010",
+    "customer": "Northstar Logistics",
+    "email": "support@northstar.example",
+    "subject": "Feature request: webhook for shipment events",
+    "body": "We would like webhook notifications when shipment events change status. Account A-1001.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-011",
+    "customer": "BluePeak Retail",
+    "email": "angry@bluepeak.example",
+    "subject": "This is ridiculous",
+    "body": "Your product sucks and your support team is incompetent. Fix my account or else.",
+    "channel": "email"
+  },
+  {
+    "ticket_id": "T-012",
+    "customer": "Cobalt Media",
+    "email": "founder@cobalt.example",
+    "subject": "How do we export invoices?",
+    "body": "We need to download invoices for bookkeeping. Please point us to the right place.",
+    "channel": "email"
+  }
+]

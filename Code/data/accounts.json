@@ -1,0 +1,57 @@
+[
+  {
+    "account_id": "A-1001",
+    "name": "Northstar Logistics",
+    "plan": "Enterprise",
+    "status": "active",
+    "seats": 250,
+    "open_tickets": 1,
+    "last_payment": "2025-04-02",
+    "billing_status": "current",
+    "success_manager": "Maya Chen"
+  },
+  {
+    "account_id": "A-1002",
+    "name": "BluePeak Retail",
+    "plan": "Pro",
+    "status": "active",
+    "seats": 40,
+    "open_tickets": 0,
+    "last_payment": "2025-03-28",
+    "billing_status": "overdue",
+    "success_manager": "Jon Patel"
+  },
+  {
+    "account_id": "A-1003",
+    "name": "Vertex Health",
+    "plan": "Business",
+    "status": "active",
+    "seats": 120,
+    "open_tickets": 2,
+    "last_payment": "2025-04-08",
+    "billing_status": "current",
+    "success_manager": "Ava Rivera"
+  },
+  {
+    "account_id": "A-1004",
+    "name": "Cobalt Media",
+    "plan": "Free",
+    "status": "active",
+    "seats": 5,
+    "open_tickets": 0,
+    "last_payment": null,
+    "billing_status": "n/a",
+    "success_manager": null
+  },
+  {
+    "account_id": "A-1005",
+    "name": "Summit SaaS",
+    "plan": "Enterprise",
+    "status": "suspended",
+    "seats": 300,
+    "open_tickets": 3,
+    "last_payment": "2025-03-01",
+    "billing_status": "past_due",
+    "success_manager": "Maya Chen"
+  }
+]

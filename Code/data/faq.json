@@ -1,0 +1,32 @@
+[
+  {
+    "id": "FAQ-01",
+    "tags": ["billing", "invoice", "payment", "charge"],
+    "question": "How do I download invoices?",
+    "answer": "Invoices are available under Billing > Invoices. Enterprise customers can also request a PDF copy from support."
+  },
+  {
+    "id": "FAQ-02",
+    "tags": ["password", "login", "access", "account"],
+    "question": "How do users reset a forgotten password?",
+    "answer": "Users can reset passwords from the login page by selecting 'Forgot password'. If email access is unavailable, an admin can trigger a reset from the admin console."
+  },
+  {
+    "id": "FAQ-03",
+    "tags": ["feature", "request", "roadmap"],
+    "question": "Can customers request a new feature?",
+    "answer": "Yes. Feature requests should be logged in the product feedback portal and routed to the product team for triage."
+  },
+  {
+    "id": "FAQ-04",
+    "tags": ["status", "incident", "outage", "bug"],
+    "question": "Where is the status page?",
+    "answer": "The public status page is updated with incidents, scheduled maintenance, and resolution notes. For active incidents, support should reference the latest incident ID."
+  },
+  {
+    "id": "FAQ-05",
+    "tags": ["refund", "cancellation", "billing"],
+    "question": "What is the refund policy?",
+    "answer": "Refunds are only issued for duplicate charges, clear billing errors, or qualifying cancellations within 14 days of purchase. Approval is required for anything outside policy."
+  }
+]
